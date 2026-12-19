@@ -1,2 +1,6 @@
 ### C++ & OOP Practice
-Practice programs and object-oriented programming exercises.
+- Classes and Objects
+- Constructors and Destructors
+- Inheritance
+- Polymorphism
+- Encapsulation
