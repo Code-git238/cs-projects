@@ -1,2 +1,1 @@
-# cs-projects
-C++ and OOP practice programs.
+### C++ & OOP Practice
